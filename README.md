@@ -22,7 +22,7 @@ Internship tools (XML parsing of 1200+ files, Excel test reports, an ARM device 
 | When | Role |
 |---|---|
 | 2026 – now | **Intern Data Engineer**, Capgemini (Insights & Data), Wrocław |
-| Jul – Aug 2024 | **IT Intern (Erasmus+)**, ESMOVIA, Valencia: standalone web app with async API integrations in React + TypeScript, fully English-speaking team |
+| Jun – Jul 2024 | **IT Intern**, ESMOVIA, Valencia (EU-funded, ESF+): standalone web app with async API integrations in React + TypeScript, fully English-speaking team |
 | Sep – Oct 2023 | **Python Developer Intern**, GRYFTEC Embedded Systems: 5 production scripts in a month, processing 1200+ XML files, automated data validation, web scraping |
 | Jul – Aug 2023 | **IT Network & Infrastructure Intern**, E-CHO: network device configuration, hardware and software troubleshooting |
 
@@ -38,6 +38,6 @@ Internship tools (XML parsing of 1200+ files, Excel test reports, an ARM device 
 
 - **Wrocław University of Science and Technology**, Systems Engineering (2025 – now)
 - **IT Technician** (technik informatyk), SCI Technical School, Szczecin (2020 – 2025), 94% in both vocational exams (INF.02, INF.03)
-- Cambridge English: First (FCE), 2022 · Erasmus+ mobility certificate, 2024
+- Cambridge English: First (FCE), 2022 · Learning mobility certificate (European Funds, ESF+), 2024
 
 Besides code: student organization BEST Wrocław, tutoring math, volleyball and strength training.
